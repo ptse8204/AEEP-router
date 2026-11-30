@@ -1,0 +1,32 @@
+name: CI-only hardening smoke
+
+on:
+  push:
+    branches: [codex/ci-hardening-20261130]
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+        env:
+          GIT_CONFIG_COUNT: "1"
+          GIT_CONFIG_KEY_0: core.longpaths
+          GIT_CONFIG_VALUE_0: "true"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python -m pip install -e '.[dev]'
+      - run: python scripts/generate_schemas.py --check
+      - run: python -m pytest -q tests/test_ci_checkout.py tests/test_cli.py::test_cli_init_doctor_route_run_history tests/test_codex_plugin_launcher.py
+      - run: python -m build
