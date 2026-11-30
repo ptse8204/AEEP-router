@@ -2,6 +2,8 @@ name: CI
 
 on:
   push:
+    branches-ignore: [codex/ci-portable-20261130]
+    tags: ['**']
   pull_request:
 
 permissions:

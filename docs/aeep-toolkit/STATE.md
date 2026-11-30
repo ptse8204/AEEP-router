@@ -1488,11 +1488,11 @@ The original guest and driver were reconstructed cryptographically to
 prove the narrow change. Executed review `51ae1f19` retains the same
 packages, protected inputs, sandbox and one-operation ceiling.
 
-The [CFPB route audit](../../.aeep/completion-20261116/cfpb-runtime-route-audit-20261117/route-audit.json)
-confirms that canonical v7 recipe invocation requires a no-extra-mounts
-image and a bound integration plan. A first local COPY-only journey is
-being prepared from the existing site and protected context under
-recorded first-attempt delegation. Full managed preparation still needs
+The local CFPB route audit confirms that canonical v7 recipe invocation
+requires a no-extra-mounts image and a bound integration plan. A first
+local COPY-only journey is being prepared from the existing site and
+protected context under recorded first-attempt delegation.
+Full managed preparation still needs
 explicit provider-disclosure rights. Waza is excluded and comparisons
 stay paused.
 
@@ -1506,12 +1506,11 @@ recovered through the unchanged ordinary callback. Both references score
 1/1. All five software reference/original pairs are now verified.
 
 ExtractBench captured an `ImportError` for native `_pydantic_core` from
-dependencies placed under scratch configured with `noexec`. The
-[read-only repeat `51ae1f19`](../../.aeep/completion-20261116/extractbench-readonly-runtime-20261117/operation-review.json)
-uses the same 70 versions and scorer. Its one worker must verify actual
-read-only/noexec flags and native origins before seven protected roles.
-Local driver and boundary checks pass. Actual execution needs repeat
-approval.
+dependencies placed under scratch configured with `noexec`. The read-only
+repeat `51ae1f19` uses the same 70 versions and scorer. Its one worker
+must verify actual read-only/noexec flags and native origins before
+seven protected roles. Local driver and boundary checks pass. Actual
+execution needs repeat approval.
 
 Using prior authorization for obsolete pytest worker copies, 2,688
 verified copies were removed while all 70 preserved-file hashes matched.
