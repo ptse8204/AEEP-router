@@ -15,6 +15,16 @@ coverage run -m pytest
 coverage report -m
 ```
 
+The `dev` extra pins Pydantic 2.12.0 so schema generation matches the checked-in
+artifacts on developer machines and CI. Runtime installations retain the broader
+supported range. Update the generator pin and review regenerated artifacts together
+when changing it; a schema-check failure under another Pydantic version does not
+by itself establish a protocol change.
+
+Windows CI passes `core.longpaths=true` only to the checkout action's Git
+processes so historical evidence paths remain intact. It does not change global
+Git configuration or rename evidence files.
+
 ## Principles
 
 1. Preserve raw resource measurements.
